@@ -80,7 +80,9 @@ header.scrolled{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop
 .menu{display:flex;gap:26px;align-items:center;font-size:.93rem;color:var(--muted)}
 .menu a:hover{color:var(--text)}
 .menu .btn{color:var(--accent-ink);padding:10px 18px}
-.lang{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font:700 .78rem Montserrat,Inter,sans-serif;letter-spacing:.06em;color:var(--text)}.lang:hover{border-color:var(--accent);color:var(--accent)}
+.lang{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font:700 .78rem Montserrat,Inter,sans-serif;letter-spacing:.06em;color:var(--text)}.lang .flag{width:20px;height:13px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}.lang:hover{border-color:var(--accent);color:var(--accent)}
+.lang-m{display:none}
+.nav-end{display:flex;align-items:center;gap:10px}
 .burger{display:none;background:none;border:0;color:var(--text);cursor:pointer;padding:8px}
 
 /* ---------- Interruptor Día / Noche ---------- */
@@ -309,6 +311,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .menu a{padding:12px 4px}
   .menu .btn{justify-content:center;margin-top:8px}
   .burger{display:block}
+  .lang-m{display:inline-flex;margin-left:auto;margin-right:6px}
+  .menu .lang{display:none}
   .hero-badge{display:none}
   .hero h1{max-width:none}
   .tagline{font-size:.56rem;letter-spacing:.16em}
@@ -335,9 +339,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <a href="#como-funciona">How it works</a>
       <a href="#aplicaciones">Applications</a>
       <a href="#obras">Projects</a>
-      <a href="../" class="lang" hreflang="es" lang="es" aria-label="Ver el sitio en español">ES</a>
+      <a href="../" class="lang" hreflang="es" lang="es" aria-label="Ver el sitio en español"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg>ES</a>
       <a href="#contacto" class="btn btn-primary">Request a quote</a>
     </nav>
+    <a href="../" class="lang lang-m" hreflang="es" lang="es" aria-label="Ver el sitio en español"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg>ES</a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -447,7 +452,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <h3>Glow in the dark printing</h3>
           <p>EcoKrom photoluminescent inks for textile printers and clothing brands: glow in the dark designs that look one way in the light and glow in the dark.</p>
           <ul><li>T-shirts and sweatshirts</li><li>Safety clothing</li><li>Kids’ and sportswear</li><li>Wristbands and merchandise for events</li><li>Screen printing</li><li>Cotton and synthetic fabrics</li></ul>
-          <figure class="vid" style="margin-bottom:24px"><img src="../img/textil-pulseras.webp" alt="Glow in the dark event wristbands (Staff, Press, Production, Hospitality, All Access) printed with EcoKrom photoluminescent ink" width="880" height="1140" loading="lazy"><figcaption>Glow in the dark wristbands for events: security and access control, printed with EcoKrom®.</figcaption></figure>
+          <figure class="vid" style="margin-bottom:24px"><div class="compare" style="aspect-ratio:880/815;border:0;border-radius:0"><img class="layer" src="../img/textil-pulseras-luz.webp" alt="Event wristbands in the light" width="880" height="815" loading="lazy"><img class="layer night" src="../img/textil-pulseras-oscuridad.webp" alt="The same wristbands glowing in the dark, printed with EcoKrom photoluminescent ink" width="880" height="815" loading="lazy"><div class="handle"></div><span class="tag l">In the light</span><span class="tag r">In the dark</span><input type="range" min="0" max="100" value="50" aria-label="Compare the wristbands in the light and in the dark"></div><figcaption>Glow in the dark wristbands for events: security and access control, printed with EcoKrom®. Slide to compare.</figcaption></figure>
           <a href="#contacto" class="btn btn-ghost" data-uso="Textiles">Get a quote for textile inks →</a>
         </div>
       </article>
