@@ -11,6 +11,9 @@
 <meta property="og:url" content="https://ecokrom.com.ar/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://ecokrom.com.ar/">
+<link rel="alternate" hreflang="es" href="https://ecokrom.com.ar/">
+<link rel="alternate" hreflang="en" href="https://ecokrom.com.ar/en/">
+<link rel="alternate" hreflang="x-default" href="https://ecokrom.com.ar/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "EcoKrom", "url": "https://ecokrom.com.ar/", "logo": "https://ecokrom.com.ar/logo.webp", "slogan": "Tecnología del futuro.", "description": "EcoKrom: pinturas y tintas fotoluminiscentes (glow in the dark) para construcción, textil, industria gráfica y arte.", "areaServed": "AR", "contactPoint": {"@type": "ContactPoint", "telephone": "+54-9-11-3261-3024", "contactType": "sales", "availableLanguage": "es"}, "alternateName": ["Eco Krom", "EcoKrom®"], "keywords": "fotoluminiscente, glow in the dark, pintura fotoluminiscente, tinta fotoluminiscente, fosforescente"}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -76,6 +79,7 @@ header.scrolled{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop
 .menu{display:flex;gap:26px;align-items:center;font-size:.93rem;color:var(--muted)}
 .menu a:hover{color:var(--text)}
 .menu .btn{color:var(--accent-ink);padding:10px 18px}
+.lang{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font:700 .78rem Montserrat,Inter,sans-serif;letter-spacing:.06em;color:var(--text)}.lang:hover{border-color:var(--accent);color:var(--accent)}
 .burger{display:none;background:none;border:0;color:var(--text);cursor:pointer;padding:8px}
 
 /* ---------- Interruptor Día / Noche ---------- */
@@ -329,6 +333,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#aplicaciones">Aplicaciones</a>
       <a href="#obras">Trabajos</a>
+      <a href="en/" class="lang" hreflang="en" lang="en" aria-label="View the site in English">EN</a>
       <a href="#contacto" class="btn btn-primary">Pedir cotización</a>
     </nav>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
